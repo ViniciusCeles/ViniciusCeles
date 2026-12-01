@@ -19,7 +19,7 @@ Estou focado em me especializar na área de dados e, por isso, venho me aprofund
 </p>
 
 <!-- STATUS-->
-<p align="center">
+<!--<p align="center">
   <a href="https://github.com/anuraghazra/github-readme-stats">
     <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ViniciusCeles&show_icons=true&rank_icon=github&theme=aura" />
     <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ViniciusCeles&theme=aura" />
