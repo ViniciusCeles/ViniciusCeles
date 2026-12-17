@@ -1,4 +1,4 @@
-# Olá! 👋 Eu sou o Vinicius Celes 💻
+# Olá! Eu sou o Vinicius Celes 💻
 
 Transformo processos manuais em eficiência e adoro construir soluções inteligentes com código e dados! 🚀
 
