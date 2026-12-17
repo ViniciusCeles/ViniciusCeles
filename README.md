@@ -1,15 +1,21 @@
-## Olá!! Eu sou o Vinicius Celes 🧐
-Atualmente, trabalho com análise de dados e gerenciamento de incidentes. Concluí minha graduação em Gestão da Tecnologia da Informação em julho de 2025 e tenho grande ambição em me tornar um DBA (Administrador de Banco de Dados).
-Estou focado em me especializar na área de dados e, por isso, venho me aprofundando diariamente em Python, SQL e MySQL.
+# Olá! 👋 Eu sou o Vinicius Celes 💻
 
-É um prazer ter você por aqui!
+Transformo processos manuais em eficiência e adoro construir soluções inteligentes com código e dados! 🚀
 
-## 🚀 Sobre mim:
-- 🔭 Atualmente atuo com gerenciamento de incidentes
-- 🌱 Estudando: Python, SQL e MySQL
-- 👯 Em busca de oportunidades em análise de dados
-- 📫 Contato: vinius.celes73@outlook.com
-- ⚡ Curiosidade: Sou apaixonado por videogames 👾
+### 🛠️ O que eu curto e faço:
+- 🐍 **Automação & Python:** Desenvolvimento de scripts com Pandas e Selenium para extração, tratamento e consolidação de dados.
+- 🗄️ **Banco de Dados & SQL:** Focado em SQL e MySQL, garantindo eficiência e boa gestão de dados.
+- ⚙️ **Tecnologia & Processos:** Experiência com ServiceNow, Power Automate, SharePoint e Microsoft Copilot Studio.
+
+### 🌱 Foco atual:
+- Aprofundando cada vez mais em **Python avançado, SQL e administração de bancos de dados**.
+- Criando automações para otimizar o dia a dia.
+- 🎮 Nas horas vagas, sou apaixonado por videogames!
+
+📫 **Meus Contatos**
+- Email: vinius.celes73@outlook.com
+- LinkedIn: [Vinicius Celes](http://www.linkedin.com/in/vinicius-celes-geraldo-24902b271)
+- GitHub: [ViniciusCeles](https://github.com/ViniciusCeles)
 
 <!-- LINKEDIN-->
 <p align="left">
